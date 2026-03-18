@@ -1,0 +1,11 @@
+{
+  "services": [
+    {
+      "name": "database",
+      "type": "docker-compose",
+      "config": {
+        "path": "./postgres/docker-compose.yml"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Probar la clase de citas Agreagar una nueva cita 1`] = `
+Citas {
+  "citas": [
+    {
+      "fecha": "2023-10-01",
+      "hora": "10:00",
+      "id": 1734213120284,
+      "mascota": "Firulais",
+      "propietario": "Juan Perez",
+      "sintomas": "Tos",
+      "telefono": "123456789",
+    },
+  ],
+}
+`;
+
+exports[`Probar la clase de citas actualizar cita 1`] = `
+Citas {
+  "citas": [
+    {
+      "fecha": "Nueva fecha",
+      "hora": "Nueva hora",
+      "id": 1734213120284,
+      "mascota": "Nuevo nombre",
+      "propietario": "Nuevo propietario",
+      "sintomas": "Nuevos sintomas",
+      "telefono": "Nuevo telefono",
+    },
+  ],
+}
+`;
+
+exports[`Probar la clase de citas eliminar cita 1`] = `
+Citas {
+  "citas": [],
+}
+`;

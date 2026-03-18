@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/skeleton.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/classes.css" > </link>
+</head>
+<body>
+
+<!--LocalSotrage Proyecto ejemplo-->
+<!--    <div id="contenido">-->
+<!--        <div class="container">-->
+
+<!--            <h1>Local Storage</h1>-->
+<!--            <div class="row">-->
+<!--                <div class="six columns">-->
+<!--                    <label for="tweet">Tweet:</label>-->
+<!--                    <form  id="formulario">-->
+<!--                            <label for="tweet"></label>-->
+<!--                            <textarea id="tweet" class="u-full-width"></textarea>-->
+<!--                            <input type="submit" class="button u-full-width button-primary" value="Agregar">-->
+<!--                    </form>-->
+<!--                </div>-->
+<!--                <div class="six columns">-->
+<!--                    <h2>Mis Tweets</h2>-->
+<!--                    <div id="lista-tweets"></div>-->
+<!--                </div>-->
+<!--            </div>-->
+
+<!--        </div>-->
+<!--    </div> &lt;!&ndash;#contenido&ndash;&gt;-->
+
+
+<!--    <script src="app.js"></script>-->
+<!--    <script src="localStorage.js"></script>-->
+<!--        <script src="SetsSymbols.js"></script>-->
+<!--        <script src="Prototype.js"></script>-->
+
+<div class="container">
+    <header>
+        <h1 class="text-center">Gasto Semanal</h1>
+    </header>
+    <section class="contenido-principal">
+        <div class="row">
+            <div class="col ">
+                <div class="contenido primario">
+                    <h2 class="text-center">Añade tus gastos aqui</h2>
+                    <form id="agregar-gasto" action="#">
+                        <div class="form-group">
+                            <label for="gasto">Gasto:</label>
+                            <input type="text" class="form-control" id="gasto" placeholder="Nombre Gasto">
+                        </div>
+                        <div class="form-group">
+                            <label for="cantidad">Cantidad:</label>
+                            <input type="text" class="form-control" id="cantidad" placeholder="Cantidad en $">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Agregar</button>
+                    </form>
+
+                </div> <!--.contenido-->
+            </div> <!--.col-->
+
+            <div class="col">
+                <div class="contenido secundario">
+
+                    <h2 class="text-center">Listado</h2>
+
+                    <div id="gastos">
+                        <ul class="list-group"></ul>
+                    </div>
+                    <div id="presupuesto" class="presupuesto">
+                        <div class="alert alert-primary">
+                            <p>Presupuesto: $ <span id="total"></span> </p>
+                        </div>
+                        <div class="restante alert alert-success">
+                            <p>Restante: $ <span id="restante"></span></p>
+                        </div>
+                    </div> <!--.presupuesto-->
+                </div> <!--.contenido-->
+            </div><!--.col-->
+        </div> <!--.row-->
+    </section>
+</div>
+
+        <script src="proyectoClass.js"></script>
+</body>
+</html>

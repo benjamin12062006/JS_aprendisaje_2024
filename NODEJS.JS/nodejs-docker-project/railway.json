@@ -1,0 +1,11 @@
+{
+    "services": [
+      {
+        "name": "app",
+        "dockerCompose": {
+          "file": "docker-compose.yml",
+          "service": "app"
+        }
+      }
+    ]
+  }
